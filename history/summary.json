@@ -5,13 +5,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/pizza-service.kallai-byu-cs.click.ico",
     "slug": "jwt-pizza",
     "status": "down",
-    "uptime": "63.13%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "63.13%",
-    "uptimeYear": "63.13%",
+    "uptime": "60.19%",
+    "uptimeDay": "22.34%",
+    "uptimeWeek": "88.91%",
+    "uptimeMonth": "60.19%",
+    "uptimeYear": "60.19%",
     "time": 256,
-    "timeDay": 102,
+    "timeDay": 0,
     "timeWeek": 216,
     "timeMonth": 256,
     "timeYear": 256,
@@ -21,7 +21,9 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
-      "2026-11-25": 1325
+      "2026-11-25": 1325,
+      "2026-12-10": 840,
+      "2026-12-09": 278
     }
   }
 ]
